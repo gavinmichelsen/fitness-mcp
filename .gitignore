@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.local
+
+# Virtual environment
+.venv/
+venv/
+
+# Data (can be re-ingested)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code (user-specific)
+.claude/
+
+# MCP config (user-specific paths)
+.mcp.json

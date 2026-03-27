@@ -1,0 +1,19 @@
+# Ingestion
+biopython>=1.83
+requests>=2.31
+
+# Embeddings
+sentence-transformers>=2.7
+
+# Vector store
+chromadb>=0.5
+
+# Database
+# (sqlite3 is built into Python)
+
+# MCP Server (for later)
+mcp>=1.0
+
+# Utilities
+tqdm>=4.66
+python-dotenv>=1.0

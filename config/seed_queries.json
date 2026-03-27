@@ -1,0 +1,85 @@
+{
+  "entrez": {
+    "email": "your_email@example.com",
+    "api_key": null,
+    "batch_size": 100,
+    "max_results_per_query": 500
+  },
+
+  "seed_authors": [
+    "Schoenfeld BJ",
+    "Helms ER",
+    "Henselmans M",
+    "Trexler ET",
+    "Krieger JW",
+    "Aragon AA",
+    "Phillips SM",
+    "Morton RW",
+    "Haun CT",
+    "Roberts BM",
+    "Nuckols G",
+    "Zourdos MC"
+  ],
+
+  "seed_journals": [
+    "J Int Soc Sports Nutr",
+    "Sports Med",
+    "Med Sci Sports Exerc",
+    "J Strength Cond Res",
+    "Br J Sports Med",
+    "Nutrients",
+    "Int J Sport Nutr Exerc Metab",
+    "Eur J Sport Sci",
+    "J Appl Physiol",
+    "Scand J Med Sci Sports"
+  ],
+
+  "seed_topics": [
+    {
+      "name": "hypertrophy",
+      "query": "(\"resistance training\"[MeSH] OR \"resistance exercise\") AND (\"muscle hypertrophy\" OR \"muscle growth\" OR \"muscle protein synthesis\")"
+    },
+    {
+      "name": "protein_intake",
+      "query": "(\"dietary proteins\"[MeSH] OR \"protein intake\") AND (\"exercise\" OR \"resistance training\") AND (\"muscle\" OR \"body composition\")"
+    },
+    {
+      "name": "creatine",
+      "query": "\"creatine\"[MeSH] AND (\"exercise\" OR \"athletic performance\" OR \"muscle strength\")"
+    },
+    {
+      "name": "sleep_supplements",
+      "query": "(\"magnesium\" OR \"melatonin\" OR \"glycine\" OR \"ashwagandha\") AND \"sleep\" AND (\"exercise\" OR \"recovery\" OR \"athletic\")"
+    },
+    {
+      "name": "body_composition",
+      "query": "(\"body composition\"[MeSH]) AND (\"resistance training\" OR \"exercise\") AND (\"fat loss\" OR \"lean mass\" OR \"recomposition\")"
+    },
+    {
+      "name": "training_volume",
+      "query": "(\"resistance training\") AND (\"training volume\" OR \"dose-response\" OR \"sets per week\") AND (\"strength\" OR \"hypertrophy\")"
+    },
+    {
+      "name": "recovery",
+      "query": "(\"muscle recovery\" OR \"exercise recovery\") AND (\"sleep\" OR \"nutrition\" OR \"supplementation\") AND (\"performance\" OR \"adaptation\")"
+    },
+    {
+      "name": "cardiovascular_exercise",
+      "query": "(\"aerobic exercise\" OR \"cardiorespiratory fitness\" OR \"concurrent training\") AND (\"resistance training\" OR \"muscle\" OR \"body composition\")"
+    }
+  ],
+
+  "date_range": {
+    "min_year": 2010,
+    "max_year": 2026
+  },
+
+  "publication_type_filters": [
+    "Review",
+    "Systematic Review",
+    "Meta-Analysis",
+    "Randomized Controlled Trial",
+    "Clinical Trial",
+    "Comparative Study"
+  ]
+}
